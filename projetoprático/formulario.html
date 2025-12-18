@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato | Viva Natural</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+    <section id="contato">
+        <h2>Fale Conosco</h2>
+        <p>Preencha o formulário abaixo e entraremos em contato.</p>
+
+        <form id="form-contato">
+            <label for="nome">Nome completo</label>
+            <input type="text" id="nome" name="nome" >
+
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email">
+
+            <label for="telefone">Telefone</label>
+            <input type="tel" id="telefone" name="telefone">
+
+            <label for="assunto">Assunto</label>
+            <select id="assunto" name="assunto">
+                <option>Dúvidas</option>
+                <option>Sugestões</option>
+                <option>Pedidos</option>
+                <option>Outros</option>
+            </select>
+
+            <label for="mensagem">Mensagem</label>
+            <textarea id="mensagem" name="mensagem" rows="4"></textarea>
+
+            <button type="submit">Enviar</button>
+        </form>
+        <a href="index.html" class="btn-voltar">← Voltar para a página inicial</a>
+    </section>
+
+</body>
+</html>
